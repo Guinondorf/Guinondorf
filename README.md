@@ -48,15 +48,6 @@ Neste momento, estou aprofundando meus conhecimentos e utilizando no dia a dia:
 
 ---
 
-<div align="center">
-  <a href="https://github.com/SEU-USUARIO-GITHUB">
-    <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</div>
-
----
-
 ## 🌐 Conecte-se comigo
 - 💼 **LinkedIn:** [Acessar meu perfil](https://www.linkedin.com/in/guilherme-louren%C3%A7o-2a1388425/)
 - 🎓 **DIO:** [Meu perfil na Digital Innovation One](https://web.dio.me/users/guilhermefreirefortuna)
