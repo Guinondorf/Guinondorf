@@ -49,8 +49,6 @@ Neste momento, estou aprofundando meus conhecimentos e utilizando no dia a dia:
 ---
 
 ## 📊 Estatísticas no GitHub
-*(Lembre-se de trocar `SEU-USUARIO-GITHUB` pelo seu usuário real)*
-
 <div align="center">
   <a href="https://github.com/SEU-USUARIO-GITHUB">
     <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
